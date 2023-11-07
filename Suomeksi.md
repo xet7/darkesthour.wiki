@@ -28,11 +28,11 @@ Lauri, koska on pääkäyttäjä:
 ```
 git clone git@github.com:xet7/darkesthour
 
-git clone git@github.com:darkesthourgame/darkeshourgame.github.io
+git clone git@github.com:darkesthourgame/darkesthourgame.github.io
 ```
 Joku muu forkkauksen jälkeen, esim. Severi:
 ```
 git clone git@github.com:seve12/darkesthour
 
-git clone git@github.com:seve12/darkeshourgame.github.io
+git clone git@github.com:seve12/darkesthourgame.github.io
 ```
